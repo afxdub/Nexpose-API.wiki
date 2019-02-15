@@ -7,7 +7,7 @@
 
 # USAGE
 
-The module contains two cmdlets - Get-IDFromIP and Add-Exception. Their usage and parameters are expalined below.
+The module contains two cmdlets - Get-IDFromIP and Add-Exception. Their usage and parameters are explained below.
 
 ## Get-IDFromIP
 
